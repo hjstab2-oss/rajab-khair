@@ -1,0 +1,14 @@
+{
+  "latest_version": "2.1.2",
+  "build_number": 4,
+  "release_date": "2026-12-11",
+  "apk_size_mb": 58.3,
+  "apk_url": "https://github.com/hjstab2-oss/rajab-khair/releases/latest/download/rajab-khair-release.apk",
+  "website_url": "https://hjstab2-oss.github.io/rajab-khair/",
+  "force_update": false,
+  "changelog": [
+    "ضبط وتوسيط أيقونة التطبيق الكاليغرافية بدقة",
+    "تحسين أبعاد معاينة الهاتف والهوية البصرية في الموقع الرسمي للتطبيق",
+    "إصلاح زر الرجوع من المسبحة ونظام التحديثات المباشرة عبر الموقع"
+  ]
+}
