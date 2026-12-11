@@ -1,0 +1,13 @@
+{
+  "latest_version": "2.2.0",
+  "build_number": 5,
+  "release_date": "2026-12-11",
+  "apk_size_mb": 58.5,
+  "apk_url": "https://github.com/hjstab2-oss/rajab-khair/releases/latest/download/rajab-khair-release.apk",
+  "website_url": "https://hjstab2-oss.github.io/rajab-khair/",
+  "force_update": false,
+  "changelog": [
+    "إضافة صلوات الليالي الثلاثين لشهر رجب (من الإقبال) مرتبطة تلقائياً بقسم بعد العشائين والليل لليوم الذي يسبق كل ليلة",
+    "إضافة عدّاد/مسبحة مدمجة اختيارية داخل جميع صفحات الأدعية والزيارات والصلوات لحساب الركعات والتكرارات بسهولة"
+  ]
+}
