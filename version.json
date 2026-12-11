@@ -1,0 +1,14 @@
+{
+  "latest_version": "2.1.0",
+  "build_number": 2,
+  "release_date": "2026-12-11",
+  "apk_size_mb": 58.0,
+  "apk_url": "https://github.com/hjstab2-oss/rajab-khair/releases/latest/download/rajab-khair-release.apk",
+  "website_url": "https://hjstab2-oss.github.io/rajab-khair/",
+  "force_update": false,
+  "changelog": [
+    "إصلاح زر الرجوع من المسبحة للعودة السلسة إلى شاشة الأعمال",
+    "تنظيم قسم أعمال اليوم الخاصة وتحسين تجربة القراءة الورقية",
+    "إضافة نظام التحديثات المباشرة من موقع التطبيق"
+  ]
+}
